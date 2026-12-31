@@ -12,7 +12,7 @@
 
 import type { AnimalReservation, ClientContact, ClientKind, WaitlistEntry } from '@askkim/pedigree-host/domain/models';
 import type { Animal as _HostAnimal, AnimalReservation as _HostAnimalReservation, BreedingRecord as _HostBreedingRecord, CareLog as _HostCareLog, ClientContact as _HostClientContact, SpeciesProfile as _HostSpeciesProfile, WaitlistEntry as _HostWaitlistEntry } from '@askkim/pedigree-host/domain/models';
-type ActiveSpeciesData = { speciesProfile: _HostSpeciesProfile; animals: _HostAnimal[]; herdById: Map<string, _HostAnimal>; breedings: _HostBreedingRecord[]; careLogs: _HostCareLog[]; clients: _HostClientContact[]; waitlist: _HostWaitlistEntry[]; reservations: _HostAnimalReservation[]; };
+type ActiveSpeciesData = { speciesProfile: _HostSpeciesProfile; animals: _HostAnimal[]; herdById: Map<string, _HostAnimal>; breedings: _HostBreedingRecord[]; careLogs: _HostCareLog[]; clientContacts: _HostClientContact[]; waitlistEntries: _HostWaitlistEntry[]; animalReservations: _HostAnimalReservation[]; };
 import { isAnimalInHerd } from '@askkim/pedigree-host/domain/models';
 import { foldSearchText } from '@askkim/pedigree-host/domain/inputSanitization';
 import type { ReservationFilter, WaitlistFilter } from './crmTypes';
