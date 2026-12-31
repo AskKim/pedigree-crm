@@ -20,7 +20,7 @@ export interface PluginPackageManifest {
 
 export const PLUGIN_MANIFEST: PluginPackageManifest = Object.freeze({
   packageName: '@askkim/pedigree-crm',
-  version: '0.1.0-alpha.3',
+  version: '0.1.0-alpha.4',
   moduleId: 'crm',
   kind: 'route-cluster',
   title: 'Client CRM & Waitlist Plugin',
